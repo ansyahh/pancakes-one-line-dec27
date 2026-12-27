@@ -4,7 +4,7 @@ import { dirname } from "node:path";
 const OUTPUT_PATH = "/output/entry.txt";
 
 const recipe =
-  "Mix 200g flour, 2tsp baking powder, 1Tbsp sugar, ½tsp salt, 250ml milk (flour:milk 4:5), 1 egg, 30g melted butter; rest 10min, fry 80ml ladles medium-hot till bubbles pop, edges set—flip, keep lumps.";
+  "Mix 200g flour, 10g baking powder, 3g salt, 250ml milk, flour:milk 4:5, egg, 30g melted butter, leave lumps for lift; rest 10min, fry 80ml portions medium heat, till bubbles pop, edges set, flip 1min.";
 
 function assertEntry(text: string): void {
   const length = [...text].length;
